@@ -1,0 +1,80 @@
+.menu ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    gap: 32px; /* Espaço entre os itens */
+}
+
+.menu li {
+    display: inline-block;
+    font-size: 18px;
+    color: #fff;
+}
+
+header {
+    margin-bottom: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #333333;
+}
+
+.titulo {
+    text-align: center;
+    color:  #555555;
+    padding: 20px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.produtos {
+    display: flex;
+    flex-wrap: wrap;    
+    justify-content: center;
+}
+
+.card {
+    width: 300px;
+    border: none;
+    box-shadow: none;
+    margin: 10px;
+}
+
+.rodape {
+  background-color: #fff5f7;
+  color:  #555555;
+  padding: 20px;            
+  text-align: center;       
+  font-size: 14px;         
+}
+
+body {
+    background-color: #FFA07A;
+}
+/*celular e tablet*/
+@media (max-width: 768px) {
+  .produtos {
+    flex-direction: column;  
+    align-items: center;
+  }
+
+  .card {
+    width: 90%; 
+  }
+}
+
+/*tela pequena*/
+@media (max-width: 480px) {
+  header {
+    font-size: 18px;
+    padding: 10px;
+  }
+
+  .btn {
+    padding: 6px 10px;
+    font-size: 14px;
+  }
+}
+
